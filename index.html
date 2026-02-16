@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inma & Alejandro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --lila-oscuro: #7E6A9F;
+    --lila-medio: #B8A8D8;
+    --lila-claro: #EAE4F5;
+    --blanco: #ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Montserrat', sans-serif;
+    background: var(--lila-claro);
+    color:#444;
+}
+
+section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+h1,h2,h3{
+    font-family: 'Playfair Display', serif;
+    font-weight:600;
+}
+
+.hero{
+    background: linear-gradient(135deg,var(--lila-medio),var(--lila-oscuro));
+    color:white;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    letter-spacing:2px;
+}
+
+.hero .date{
+    margin-top:20px;
+    font-size:18px;
+    letter-spacing:3px;
+}
+
+.initials{
+    font-size:80px;
+    margin:30px 0;
+    letter-spacing:10px;
+    opacity:0.9;
+}
+
+.card{
+    background:white;
+    max-width:700px;
+    margin:40px auto;
+    padding:60px 30px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+}
+
+.card h2{
+    color:var(--lila-oscuro);
+    margin-bottom:20px;
+}
+
+.details{
+    margin-top:20px;
+    line-height:1.8;
+}
+
+.button{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 30px;
+    border-radius:30px;
+    background:var(--lila-medio);
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.button:hover{
+    background:var(--lila-oscuro);
+}
+
+.footer{
+    background:var(--lila-oscuro);
+    color:white;
+    padding:60px 20px;
+}
+
+.timeline{
+    max-width:600px;
+    margin:40px auto;
+    text-align:left;
+}
+
+.timeline div{
+    margin-bottom:20px;
+    padding-left:20px;
+    border-left:3px solid var(--lila-medio);
+}
+
+@media(max-width:600px){
+    .hero h1{
+        font-size:34px;
+    }
+    .initials{
+        font-size:60px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="initials">I & A</div>
+    <h1>Inma & Alejandro</h1>
+    <div class="date">06 · Septiembre · 2026</div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>¡Nos Casamos!</h2>
+        <p>Con muchísima ilusión queremos compartir con vosotros uno de los días más importantes de nuestra vida.</p>
+        <div class="details">
+            📍 Finca Los Olivos<br>
+            🕔 20:30 horas<br>
+            📅 06 de Septiembre de 2026
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>Itinerario del Día</h2>
+        <div class="timeline">
+            <div>
+                <strong>20:30</strong> – Ceremonia
+            </div>
+            <div>
+                <strong>21:30</strong> – Cóctel
+            </div>
+            <div>
+                <strong>22:30</strong> – Cena
+            </div>
+            <div>
+                <strong>00:00</strong> – Fiesta
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>Código de Vestimenta</h2>
+        <p>Elegante · Tonos suaves y pasteles</p>
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>Confirmación de Asistencia</h2>
+        <p>Por favor, confirma antes del 1 de Agosto.</p>
+        <a href="#" class="button">Confirmar asistencia</a>
+    </div>
+</section>
+
+<section class="footer">
+    <h2>Gracias por formar parte de nuestra historia</h2>
+    <p style="margin-top:20px;">Con cariño,<br>Inma & Alejandro</p>
+</section>
+
+</body>
+</html>
